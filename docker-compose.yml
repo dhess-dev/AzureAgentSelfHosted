@@ -21,7 +21,9 @@ services:
       AZP_AGENT_NAME: ${AZP_AGENT_NAME}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-      - azdo-work:/azp/_work
+      - azdo-azp:/azp
 
 volumes:
   azdo-work:
+  azdo-azp:
+
